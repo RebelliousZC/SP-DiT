@@ -8,10 +8,10 @@ import glob
 
 # ================= 配置区域 =================
 # 输入文件夹：TrajAir 原始 txt 数据路径
-DATA_ROOT = './data/trajair/7days4/processed_data/' # 修改处
-TRAIN_DIR = os.path.join(DATA_ROOT, 'train') # 修改处
-TEST_DIR = os.path.join(DATA_ROOT, 'test') # 修改处
-OUTPUT_DIR = DATA_ROOT # 修改处
+DATA_ROOT = './data/trajair/7days4/processed_data/' 
+TRAIN_DIR = os.path.join(DATA_ROOT, 'train') 
+TEST_DIR = os.path.join(DATA_ROOT, 'test') 
+OUTPUT_DIR = DATA_ROOT 
 
 
 DOWNSAMPLE_RATE = 5  
@@ -20,7 +20,7 @@ PRED_LEN = 24
 STRIDE = 1 
 
 # TrajAir 列索引: 0:Frame, 1:Aircraft_ID, 2:x(km), 3:y(km), 4:z(km), 5:windx, 6:windy
-FEATURE_COLS_IDX = [2, 3, 4] # 修改处
+FEATURE_COLS_IDX = [2, 3, 4] 
 # =======================================
 
 def load_and_window(directory):
